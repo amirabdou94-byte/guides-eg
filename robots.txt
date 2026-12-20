@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amirabdou94-byte.github.io/guides-eg/sitemap.xml
